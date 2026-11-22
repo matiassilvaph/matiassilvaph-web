@@ -896,6 +896,133 @@ POSTS = [
 """
  },
 },
+{
+ "slug": "que-lente-comprar",
+ "date": "2026-11-27",
+ "image": "tablas-forte",
+ "es": {
+  "title": 'Qué lente comprar: para qué sirve cada focal y cuál conviene primero',
+  "desc": 'Distancia focal, apertura, zoom o fijo, sensor recortado y precios aproximados. Una guía simple para elegir tu primer lente y el siguiente.',
+  "cat": "Equipo",
+  "body": """
+<p class="lead">Después de la cámara, el lente es la compra que más cambia tus fotos. Antes de gastar, conviene entender dos números y para qué sirve cada distancia focal. Con eso, la elección se hace mucho más simple.</p>
+
+<h2>Los dos números de un lente</h2>
+<p><strong>La distancia focal</strong>, en milímetros (24 mm, 50 mm, 200 mm), dice cuánto de la escena entra en la foto. Un número chico abarca mucho; uno grande acerca lo que está lejos.</p>
+<p><strong>La apertura máxima</strong> (f/1.8, f/2.8, f/4) dice cuánta luz deja pasar. Cuanto más chico el número, más luz y más fondo desenfocado. Si no tenés claro qué es, empezá por el <a href="/blog/triangulo-de-exposicion/">triángulo de exposición</a>.</p>
+<p>Un lente <strong>zoom</strong> (por ejemplo 28-70 mm) cambia de focal girando un anillo. Un lente <strong>fijo</strong> (por ejemplo 50 mm) tiene una sola focal: no hace zoom, pero suele ser más luminoso, más chico y más barato.</p>
+
+<h2>Si tu cámara tiene sensor recortado</h2>
+<p>En cámaras APS-C, como la mayoría de las de entrada, el sensor es más chico y recorta la imagen. Para saber cómo se comporta un lente, multiplicá la focal por 1,5 (por 1,6 en Canon). Un 50 mm en APS-C encuadra como un 75 mm. Un 35 mm, como un 50 mm.</p>
+
+<h2>Para qué sirve cada focal</h2>
+<ul>
+<li><strong>14 a 24 mm, gran angular:</strong> paisajes, arquitectura e interiores. Entra todo, pero deforma lo que está cerca: no sirve para retratos de cara.</li>
+<li><strong>28 a 35 mm:</strong> calle y fotografía documental. Muestra a la persona y su contexto, parecido a como lo vemos al caminar.</li>
+<li><strong>50 mm:</strong> la focal "normal". Sirve para casi todo: calle, retrato de medio cuerpo, detalles. Es la mejor escuela.</li>
+<li><strong>85 mm:</strong> el retrato clásico. Favorece las caras y separa al sujeto de un fondo desenfocado.</li>
+<li><strong>70 a 300 mm, teleobjetivo:</strong> deporte, surf, fauna y detalles lejanos. Comprime la distancia: las olas de Nazaré y el faro parecen estar uno encima del otro.</li>
+<li><strong>Macro:</strong> enfoca muy cerca y muestra texturas que a simple vista no se ven.</li>
+</ul>
+
+<h2>El lente del kit no es malo</h2>
+<p>El zoom que viene con la cámara (18-55 mm, 28-70 mm o similar) cubre de gran angular a retrato suave y alcanza para aprender. Su límite es la luz: con f/3.5 a f/5.6, de noche o en interiores tenés que subir mucho el ISO, y el fondo casi nunca queda desenfocado.</p>
+<p>Antes de comprar otro, usalo a fondo. Fijate en qué focal sacás tus fotos favoritas: el dato está en la información de cada archivo. Esa es la focal que te conviene comprar.</p>
+
+<h2>El primer lente: un 50 mm f/1.8</h2>
+<p>Para casi cualquiera, la mejor primera compra es un fijo luminoso. En cuadro completo, un 50 mm f/1.8; en APS-C, un 35 mm f/1.8 encuadra parecido. Es chico, liviano y barato, y te da tres cosas que el kit no tiene: fondo desenfocado, buena calidad y fotos sin flash cuando hay poca luz.</p>
+<p>Además, al no tener zoom, te obliga a moverte para encuadrar. Ese ejercicio mejora la composición más rápido que cualquier lente caro. Es el que uso en la Sony A7 III para retratos.</p>
+
+<h2>Precios aproximados</h2>
+<p>Valores orientativos en dólares, para lentes nuevos en Estados Unidos. En Argentina suelen ser más altos; usados, bastante más bajos.</p>
+<ul>
+<li><strong>50 mm f/1.8 de marca</strong> (Canon RF, Sony FE, Nikon Z): entre USD 200 y 300.</li>
+<li><strong>50 mm f/1.8 de marcas alternativas</strong> (Viltrox, 7Artisans, Yongnuo, con autofoco): entre USD 100 y 200.</li>
+<li><strong>Zoom luminoso f/2.8</strong> (Tamron 28-75 mm, Sigma 28-70 mm): entre USD 700 y 900.</li>
+<li><strong>Teleobjetivo básico</strong> (70-300 mm o 75-300 mm): entre USD 250 y 550.</li>
+<li><strong>Gran angular</strong> (por ejemplo 10-18 mm para APS-C o 16-35 mm f/4 para cuadro completo): entre USD 300 y 1.000.</li>
+</ul>
+
+<h2>Marcas alternativas y usados</h2>
+<p>Sigma, Tamron, Samyang y Viltrox fabrican lentes para las monturas de Sony, Canon, Nikon y Fujifilm, muchas veces a la mitad de precio que los de la marca de la cámara y con muy buena calidad. Fijate siempre que digan la montura exacta de tu cámara.</p>
+<p>Si comprás usado, revisalo contra la luz: que no tenga hongos (manchas como telarañas), rayas profundas ni polvo excesivo adentro. Probalo en tu cámara y verificá que enfoque rápido y que el diafragma funcione en todas las aperturas.</p>
+
+<h2>Después del primero</h2>
+<p>El segundo lente depende de lo que fotografiás, no de lo que tiene otra gente:</p>
+<ul>
+<li>Retratos: un 85 mm f/1.8.</li>
+<li>Calle y viajes: un 28 o 35 mm, o un zoom f/2.8 para no cambiar lentes.</li>
+<li>Deporte, surf o fauna: un teleobjetivo.</li>
+<li>Paisaje, arquitectura o propiedades: un gran angular.</li>
+</ul>
+
+<h2>Un ejercicio antes de comprar</h2>
+<p>Durante una semana, sacá todas tus fotos en una sola focal. Si tenés zoom, dejalo fijo en 35 o 50 mm y no lo toques. Al principio incomoda; al tercer día empezás a ver encuadres que antes no veías. Al final de la semana vas a saber si esa focal es para vos.</p>
+<p class="next">Lectura anterior: <a href="/blog/como-configurar-una-camara-nueva/">Cómo configurar una cámara nueva</a>.</p>
+"""
+ },
+ "en": {
+  "title": 'Which lens to buy: what each focal length is for and which to get first',
+  "desc": 'Focal length, aperture, zoom or prime, crop sensors and approximate prices. A simple guide to choosing your first lens and the next one.',
+  "cat": "Gear",
+  "body": """
+<p class="lead">After the camera, the lens is the purchase that changes your photographs the most. Before spending, it helps to understand two numbers and what each focal length is for. With that, the choice becomes much simpler.</p>
+
+<h2>The two numbers on a lens</h2>
+<p><strong>Focal length</strong>, in millimetres (24 mm, 50 mm, 200 mm), tells you how much of the scene fits in the frame. A small number takes in a lot; a large one brings distant things closer.</p>
+<p><strong>Maximum aperture</strong> (f/1.8, f/2.8, f/4) tells you how much light it lets in. The smaller the number, the more light and the more background blur. If that is not clear yet, start with the <a href="/en/blog/triangulo-de-exposicion/">exposure triangle</a>.</p>
+<p>A <strong>zoom</strong> lens (for example 28-70 mm) changes focal length when you turn a ring. A <strong>prime</strong> lens (for example 50 mm) has a single focal length: it does not zoom, but it is usually brighter, smaller and cheaper.</p>
+
+<h2>If your camera has a crop sensor</h2>
+<p>APS-C cameras, like most entry-level models, have a smaller sensor that crops the image. To know how a lens behaves, multiply its focal length by 1.5 (1.6 on Canon). A 50 mm on APS-C frames like a 75 mm. A 35 mm, like a 50 mm.</p>
+
+<h2>What each focal length is for</h2>
+<ul>
+<li><strong>14 to 24 mm, wide angle:</strong> landscapes, architecture and interiors. Everything fits, but it distorts what is close: not for face portraits.</li>
+<li><strong>28 to 35 mm:</strong> street and documentary photography. It shows the person and their context, much as we see them when walking.</li>
+<li><strong>50 mm:</strong> the "normal" focal length. It works for almost everything: street, half-body portraits, details. It is the best school.</li>
+<li><strong>85 mm:</strong> the classic portrait lens. It flatters faces and separates the subject from a blurred background.</li>
+<li><strong>70 to 300 mm, telephoto:</strong> sport, surf, wildlife and distant details. It compresses distance: the waves of Nazaré and the lighthouse look stacked on top of each other.</li>
+<li><strong>Macro:</strong> it focuses very close and shows textures you cannot see with the naked eye.</li>
+</ul>
+
+<h2>The kit lens is not bad</h2>
+<p>The zoom that comes with the camera (18-55 mm, 28-70 mm or similar) covers wide angle to gentle portrait and is enough to learn. Its limit is light: at f/3.5 to f/5.6, at night or indoors you have to raise ISO a lot, and the background rarely blurs.</p>
+<p>Before buying another, use it fully. Check which focal length your favourite photographs were taken at: it is in each file's information. That is the focal length worth buying.</p>
+
+<h2>The first lens: a 50 mm f/1.8</h2>
+<p>For almost anyone, the best first purchase is a bright prime. On full frame, a 50 mm f/1.8; on APS-C, a 35 mm f/1.8 frames similarly. It is small, light and cheap, and it gives you three things the kit lens does not: background blur, good image quality and photographs without flash in low light.</p>
+<p>Also, because it does not zoom, it makes you move to frame. That exercise improves composition faster than any expensive lens. It is the one I use on the Sony A7 III for portraits.</p>
+
+<h2>Approximate prices</h2>
+<p>Guide prices in US dollars, for new lenses in the United States. Used lenses cost considerably less.</p>
+<ul>
+<li><strong>Brand 50 mm f/1.8</strong> (Canon RF, Sony FE, Nikon Z): USD 200 to 300.</li>
+<li><strong>Third-party 50 mm f/1.8</strong> (Viltrox, 7Artisans, Yongnuo, with autofocus): USD 100 to 200.</li>
+<li><strong>Bright f/2.8 zoom</strong> (Tamron 28-75 mm, Sigma 28-70 mm): USD 700 to 900.</li>
+<li><strong>Basic telephoto</strong> (70-300 mm or 75-300 mm): USD 250 to 550.</li>
+<li><strong>Wide angle</strong> (for example 10-18 mm for APS-C or 16-35 mm f/4 for full frame): USD 300 to 1,000.</li>
+</ul>
+
+<h2>Third-party brands and used lenses</h2>
+<p>Sigma, Tamron, Samyang and Viltrox make lenses for Sony, Canon, Nikon and Fujifilm mounts, often at half the price of the camera brand's own and with very good quality. Always check that they state your camera's exact mount.</p>
+<p>If you buy used, hold the lens up to the light: no fungus (marks like cobwebs), no deep scratches and no excessive dust inside. Try it on your camera and check that it focuses quickly and that the aperture works at every setting.</p>
+
+<h2>After the first one</h2>
+<p>The second lens depends on what you photograph, not on what other people own:</p>
+<ul>
+<li>Portraits: an 85 mm f/1.8.</li>
+<li>Street and travel: a 28 or 35 mm, or an f/2.8 zoom so you do not change lenses.</li>
+<li>Sport, surf or wildlife: a telephoto.</li>
+<li>Landscape, architecture or property: a wide angle.</li>
+</ul>
+
+<h2>One exercise before buying</h2>
+<p>For a week, take all your photographs at a single focal length. If you have a zoom, leave it at 35 or 50 mm and do not touch it. At first it feels awkward; by the third day you start seeing frames you did not see before. By the end of the week you will know whether that focal length is for you.</p>
+<p class="next">Previous: <a href="/en/blog/como-configurar-una-camara-nueva/">How to set up a new camera</a>.</p>
+"""
+ },
+},
 ]
 
 # Publicación programada: solo se publican los artículos cuya fecha ya llegó (hora de Buenos Aires).

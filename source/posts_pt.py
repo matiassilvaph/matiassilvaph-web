@@ -426,4 +426,64 @@ PT = {
 <p>Com estes ajustes a câmara deixa de decidir por ti. O que fica é sair para fotografar.</p>
 <p class="next">Leitura anterior: <a href="/pt/blog/que-camara-comprar-para-empezar/">Que câmara comprar para começar a fotografar</a>.</p>
 """},
+"que-lente-comprar": {
+ "title": 'Que objetiva comprar: para que serve cada focal e qual convém primeiro',
+ "desc": 'Distância focal, abertura, zoom ou fixa, sensor recortado e preços aproximados. Um guia simples para escolher a tua primeira objetiva e a seguinte.',
+ "cat": "Equipamento",
+ "body": """
+<p class="lead">Depois da câmara, a objetiva é a compra que mais muda as tuas fotografias. Antes de gastar, convém perceber dois números e para que serve cada distância focal. Com isso, a escolha fica muito mais simples.</p>
+
+<h2>Os dois números de uma objetiva</h2>
+<p><strong>A distância focal</strong>, em milímetros (24 mm, 50 mm, 200 mm), diz quanto da cena entra na fotografia. Um número pequeno abrange muito; um grande aproxima o que está longe.</p>
+<p><strong>A abertura máxima</strong> (f/1.8, f/2.8, f/4) diz quanta luz deixa passar. Quanto mais pequeno o número, mais luz e mais fundo desfocado. Se ainda não é claro, começa pelo <a href="/pt/blog/triangulo-de-exposicion/">triângulo de exposição</a>.</p>
+<p>Uma objetiva <strong>zoom</strong> (por exemplo 28-70 mm) muda de focal ao rodar um anel. Uma objetiva <strong>fixa</strong> (por exemplo 50 mm) tem uma só focal: não faz zoom, mas costuma ser mais luminosa, mais pequena e mais barata.</p>
+
+<h2>Se a tua câmara tem sensor recortado</h2>
+<p>Nas câmaras APS-C, como a maioria das de entrada, o sensor é mais pequeno e recorta a imagem. Para saber como uma objetiva se comporta, multiplica a focal por 1,5 (por 1,6 na Canon). Uma 50 mm em APS-C enquadra como uma 75 mm. Uma 35 mm, como uma 50 mm.</p>
+
+<h2>Para que serve cada focal</h2>
+<ul>
+<li><strong>14 a 24 mm, grande angular:</strong> paisagens, arquitetura e interiores. Entra tudo, mas deforma o que está perto: não serve para retratos de rosto.</li>
+<li><strong>28 a 35 mm:</strong> rua e fotografia documental. Mostra a pessoa e o seu contexto, parecido com o que vemos ao caminhar.</li>
+<li><strong>50 mm:</strong> a focal "normal". Serve para quase tudo: rua, retrato de meio corpo, detalhes. É a melhor escola.</li>
+<li><strong>85 mm:</strong> o retrato clássico. Favorece os rostos e separa o sujeito de um fundo desfocado.</li>
+<li><strong>70 a 300 mm, teleobjetiva:</strong> desporto, surf, vida selvagem e detalhes distantes. Comprime a distância: as ondas da Nazaré e o farol parecem estar uns em cima dos outros.</li>
+<li><strong>Macro:</strong> foca muito perto e mostra texturas que à vista não se veem.</li>
+</ul>
+
+<h2>A objetiva do kit não é má</h2>
+<p>O zoom que vem com a câmara (18-55 mm, 28-70 mm ou semelhante) cobre de grande angular a retrato suave e chega para aprender. O seu limite é a luz: com f/3.5 a f/5.6, à noite ou em interiores tens de subir muito o ISO, e o fundo quase nunca fica desfocado.</p>
+<p>Antes de comprar outra, usa-a a fundo. Vê em que focal tiraste as tuas fotografias favoritas: o dado está na informação de cada ficheiro. É essa a focal que te convém comprar.</p>
+
+<h2>A primeira objetiva: uma 50 mm f/1.8</h2>
+<p>Para quase toda a gente, a melhor primeira compra é uma fixa luminosa. Em full frame, uma 50 mm f/1.8; em APS-C, uma 35 mm f/1.8 enquadra de forma parecida. É pequena, leve e barata, e dá-te três coisas que a do kit não tem: fundo desfocado, boa qualidade e fotografias sem flash quando há pouca luz.</p>
+<p>Além disso, como não tem zoom, obriga-te a mexer-te para enquadrar. Esse exercício melhora a composição mais depressa do que qualquer objetiva cara. É a que uso na Sony A7 III para retratos.</p>
+
+<h2>Preços aproximados</h2>
+<p>Valores orientativos em dólares, para objetivas novas nos Estados Unidos. Na Europa andam por valores parecidos em euros; usadas, bastante mais baixos.</p>
+<ul>
+<li><strong>50 mm f/1.8 de marca</strong> (Canon RF, Sony FE, Nikon Z): entre 200 e 300 dólares.</li>
+<li><strong>50 mm f/1.8 de marcas alternativas</strong> (Viltrox, 7Artisans, Yongnuo, com autofoco): entre 100 e 200 dólares.</li>
+<li><strong>Zoom luminoso f/2.8</strong> (Tamron 28-75 mm, Sigma 28-70 mm): entre 700 e 900 dólares.</li>
+<li><strong>Teleobjetiva básica</strong> (70-300 mm ou 75-300 mm): entre 250 e 550 dólares.</li>
+<li><strong>Grande angular</strong> (por exemplo 10-18 mm para APS-C ou 16-35 mm f/4 para full frame): entre 300 e 1000 dólares.</li>
+</ul>
+
+<h2>Marcas alternativas e usadas</h2>
+<p>Sigma, Tamron, Samyang e Viltrox fabricam objetivas para as baionetas da Sony, Canon, Nikon e Fujifilm, muitas vezes a metade do preço das da marca da câmara e com muito boa qualidade. Confirma sempre que indicam a baioneta exata da tua câmara.</p>
+<p>Se comprares usada, vê-a contra a luz: sem fungos (manchas como teias de aranha), riscos profundos nem pó em excesso lá dentro. Experimenta-a na tua câmara e confirma que foca depressa e que o diafragma funciona em todas as aberturas.</p>
+
+<h2>Depois da primeira</h2>
+<p>A segunda objetiva depende do que fotografas, não do que os outros têm:</p>
+<ul>
+<li>Retratos: uma 85 mm f/1.8.</li>
+<li>Rua e viagens: uma 28 ou 35 mm, ou um zoom f/2.8 para não trocar de objetiva.</li>
+<li>Desporto, surf ou vida selvagem: uma teleobjetiva.</li>
+<li>Paisagem, arquitetura ou imobiliário: uma grande angular.</li>
+</ul>
+
+<h2>Um exercício antes de comprar</h2>
+<p>Durante uma semana, tira todas as fotografias numa só focal. Se tens zoom, deixa-o fixo em 35 ou 50 mm e não lhe toques. Ao início é desconfortável; ao terceiro dia começas a ver enquadramentos que antes não vias. No fim da semana vais saber se essa focal é para ti.</p>
+<p class="next">Leitura anterior: <a href="/pt/blog/como-configurar-una-camara-nueva/">Como configurar uma câmara nova</a>.</p>
+"""},
 }
