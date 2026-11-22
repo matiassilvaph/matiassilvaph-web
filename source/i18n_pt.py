@@ -1,6 +1,15 @@
 # Traduções para português europeu (pt-PT): fichas, capítulos, guia e textos do modelo.
 
 PHOTOS = {
+ 'lima-virgen': ('A Virgem e o reflexo', 'Clube de pesca, Lima', 'O vidro do nicho devolve o céu e as árvores. A figura fica dentro da paisagem.'),
+ 'lima-cisterna': ('O camião-cisterna', 'Clube de pesca, Lima', 'A ferrugem cobre o tanque e a escada. Parece que ninguém o move há muito tempo.'),
+ 'lima-muelle': ('O cais', 'Clube de pesca, Lima', 'Ficam a estrutura, os candeeiros e o junco que cresce entre as estacas.'),
+ 'lima-limpieza': ('Limpeza de peixe', 'Clube de pesca, Lima', 'Os ganchos vazios e o lavatório, de frente para o rio ao fim da tarde.'),
+ 'lima-cancha': ('O campo e o banco', 'Clube de pesca, Lima', 'Redes, chapa e um banco sozinho em frente a um campo sem jogadores.'),
+ 'lima-red': ('A rede', 'Clube de pesca, Lima', 'A rede esticada, a sua sombra no chão gasto e as ervas contra a vedação.'),
+ 'lima-puente': ('A ponte', 'Clube de pesca, Lima', 'A trepadeira avança sobre o metal enferrujado.'),
+ 'lima-cano': ('O cano', 'Clube de pesca, Lima', 'Um detalhe de ferrugem em primeiro plano e o céu desfocado atrás.'),
+
  "gaviota-cartel": ('Guardiã do pôr do sol', 'Praia do Norte', 'A gaivota no letreiro, a sua sombra na parede e o último sol refletido nos vidros.'),
  "arcos-santuario": ('Debaixo dos arcos', 'Sítio da Nazaré', 'Os arcos junto ao santuário enquadram um casal que olha para o largo.'),
  "ventana-blanca": ('A janela', 'Nazaré', 'A sombra do beiral atravessa a parede caiada. Lá dentro, uma flor roxa.'),
@@ -43,6 +52,8 @@ PHOTOS = {
 }
 
 CHAPTERS = {
+ "resiste": ('O que resiste', 'Tudo o que para começa a enferrujar. Fotografias num clube de pesca em Lima, província de Buenos Aires, onde o tempo parece ter ficado parado.'),
+
  "mar": ("O mar", "A Praia do Norte é a praia com as maiores ondas do mundo. O Canhão da Nazaré concentra a energia do Atlântico em frente ao Forte e, no inverno, o mar transforma-se em espetáculo."),
  "pueblo": ("A vila", "Entre a praia e o Sítio vive uma vila piscatória com ruas que descem até ao mar, barcos pintados à mão e muros onde os gatos veem passar as pessoas."),
  "luz": ("A luz", "A Nazaré está virada a oeste. Todas as tardes o sol põe-se sobre o Atlântico e a vila inteira junta-se nos miradouros para ver."),

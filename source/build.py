@@ -51,6 +51,18 @@ CH = [
    ("ascensor-noche","El ascensor de noche","Sítio da Nazaré","Las vías del ascensor iluminadas bajan hacia el pueblo dormido."),
    ("playa-gris","Día gris en Praia do Norte","Praia do Norte","Cuatro personas en la orilla, gaviotas en el aire y la luz filtrándose entre las nubes."),
   ]),
+ ("resiste", "IV", 'Lo que resiste',
+  'Todo lo que se detiene empieza a oxidarse. Fotografías en un club de pesca de Lima, provincia de Buenos Aires, donde el tiempo parece haberse quedado quieto.',
+  [
+   ('lima-virgen', 'La Virgen y el reflejo', 'Club de pesca, Lima', 'El vidrio de la hornacina devuelve el cielo y los árboles. La figura queda adentro del paisaje.'),
+   ('lima-cisterna', 'El camión cisterna', 'Club de pesca, Lima', 'El óxido cubre el tanque y la escalera. Parece que nadie lo mueve hace mucho.'),
+   ('lima-muelle', 'El muelle', 'Club de pesca, Lima', 'Quedan la estructura, los faroles y el junco que crece entre los pilotes.'),
+   ('lima-limpieza', 'Limpieza de pescados', 'Club de pesca, Lima', 'Los ganchos vacíos y la pileta, frente al río a la tarde.'),
+   ('lima-cancha', 'La cancha y el banco', 'Club de pesca, Lima', 'Rejas, chapa y un banco solo frente a una cancha sin jugadores.'),
+   ('lima-red', 'La red', 'Club de pesca, Lima', 'La red tensa, su sombra sobre el piso gastado y el yuyo contra el alambrado.'),
+   ('lima-puente', 'El puente', 'Club de pesca, Lima', 'La enredadera avanza sobre el metal oxidado.'),
+   ('lima-cano', 'El caño', 'Club de pesca, Lima', 'Un detalle de óxido en primer plano y el cielo desenfocado detrás.'),
+  ]),
 ]
 CATS = [
  ("gato-siames","El siamés del patio","Nazaré","Mira a cámara. Las plantas adelante y el otro gato a la izquierda dan capas."),
@@ -85,17 +97,18 @@ def build(lang):
     ALL=[]
     def tr(s,t,p,n):
         return L.PHOTOS[s] if en else (t,p,n)
-    def fig(slug,t,place,note,chap,cls=""):
+    def fig(slug,t,place,note,chap,cls="",region="Nazaré, Portugal"):
         t,place,note=tr(slug,t,place,note)
-        i=len(ALL); ALL.append(dict(s=slug,t=t,p=place,n=note,c=chap))
+        i=len(ALL); ALL.append(dict(s=slug,t=t,p=place,n=note,c=chap,r=region))
         w,h=meta[slug]
         return (f'<figure class="ph {cls}" data-i="{i}"><button class="open" aria-label="{U["zoom"]}: {html.escape(t)}">'
-                f'<img src="{P}img/{slug}-s.jpg" width="{w}" height="{h}" decoding="async" alt="{html.escape(t)}. {html.escape(place)}, Nazaré, Portugal. {U["by"]}"></button>'
+                f'<img src="{P}img/{slug}-s.jpg" width="{w}" height="{h}" decoding="async" alt="{html.escape(t)}. {html.escape(place)}, {region}. {U["by"]}"></button>'
                 f'<figcaption><span class="t">{html.escape(t)}</span><span class="p">{html.escape(place)}</span></figcaption></figure>')
     chap_html=""
     for key,num,title,intro,photos in CH:
         if en: title,intro=L.CHAPTERS[key]
-        figs="".join(fig(s,t,p,n,title) for s,t,p,n in photos)
+        reg="Buenos Aires, Argentina" if key=="resiste" else "Nazaré, Portugal"
+        figs="".join(fig(s,t,p,n,title,region=reg) for s,t,p,n in photos)
         extra=""
         if key=="pueblo":
             cats="".join(fig(s,t,p,n,U["cats_chap"],"cat") for s,t,p,n in CATS)
@@ -121,7 +134,7 @@ def build(lang):
       "sameAs":["https://www.instagram.com/matiassilva.ph/","https://www.instagram.com/vivanazare/"],"knowsAbout":U["knows"]},
      {"@context":"https://schema.org","@type":"ImageGallery","name":U["gallery"],"inLanguage":("pt-PT" if lang=="pt" else lang),"url":url,"about":{"@type":"Place","name":"Nazaré, Portugal"},
       "author":{"@type":"Person","name":"Matías Silva"},
-      "image":[{"@type":"ImageObject","contentUrl":f"{SITE}img/{a['s']}.jpg","name":a["t"],"description":a["n"],"contentLocation":{"@type":"Place","name":a["p"]+", Nazaré, Portugal"},"creator":{"@type":"Person","name":"Matías Silva"},"creditText":"Matías Silva","copyrightNotice":"© 2026 Matías Silva","copyrightHolder":{"@type":"Person","name":"Matías Silva"}} for a in ALL]},
+      "image":[{"@type":"ImageObject","contentUrl":f"{SITE}img/{a['s']}.jpg","name":a["t"],"description":a["n"],"contentLocation":{"@type":"Place","name":a["p"]+", "+a["r"]},"creator":{"@type":"Person","name":"Matías Silva"},"creditText":"Matías Silva","copyrightNotice":"© 2026 Matías Silva","copyrightHolder":{"@type":"Person","name":"Matías Silva"}} for a in ALL]},
      {"@context":"https://schema.org","@type":"FAQPage","inLanguage":("pt-PT" if lang=="pt" else lang),"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in FQ]},
     ]
     headlinks=(f'<link rel="canonical" href="{url}">\n<link rel="alternate" hreflang="es" href="{SITE}">\n'

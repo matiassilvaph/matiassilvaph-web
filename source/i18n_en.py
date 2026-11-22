@@ -1,6 +1,15 @@
 # Traducciones al inglés: fichas, capítulos, guía y textos de la plantilla.
 
 PHOTOS = {
+ 'lima-virgen': ('The Virgin and the reflection', 'Fishing club, Lima', 'The glass of the niche gives back the sky and the trees. The figure ends up inside the landscape.'),
+ 'lima-cisterna': ('The tanker truck', 'Fishing club, Lima', 'Rust covers the tank and the ladder. It looks as if no one has moved it in a long time.'),
+ 'lima-muelle': ('The pier', 'Fishing club, Lima', 'What remains is the frame, the lamps and the reeds growing between the posts.'),
+ 'lima-limpieza': ('Fish cleaning', 'Fishing club, Lima', 'Empty hooks and the sink, facing the river in the afternoon.'),
+ 'lima-cancha': ('The court and the bench', 'Fishing club, Lima', 'Fences, corrugated metal and a lone bench facing a court with no players.'),
+ 'lima-red': ('The net', 'Fishing club, Lima', 'The taut net, its shadow on the worn floor and the weeds against the fence.'),
+ 'lima-puente': ('The bridge', 'Fishing club, Lima', 'The vine creeps over the rusted metal.'),
+ 'lima-cano': ('The pipe', 'Fishing club, Lima', 'A rusted detail in the foreground and the blurred sky behind.'),
+
  "gaviota-cartel": ('Keeper of the sunset', 'Praia do Norte', 'The gull on the sign, its shadow on the wall and the last sun reflected in the glass.'),
  "arcos-santuario": ('Under the arches', 'Sítio da Nazaré', 'The arches beside the sanctuary frame a couple looking out at the square.'),
  "ventana-blanca": ('The window', 'Nazaré', 'The shadow of the eaves crosses the whitewashed wall. Inside, a purple flower.'),
@@ -43,6 +52,8 @@ PHOTOS = {
 }
 
 CHAPTERS = {
+ "resiste": ('What endures', 'Everything that stops begins to rust. Photographs at a fishing club in Lima, Buenos Aires province, where time seems to have stood still.'),
+
  "mar": ("The sea", "Praia do Norte is the beach with the biggest waves in the world. The Nazaré Canyon concentrates the energy of the Atlantic in front of the Forte, and in winter the sea becomes a spectacle."),
  "pueblo": ("The town", "Between the beach and the Sítio lives a fishing town with streets that run down to the sea, hand-painted boats and walls where cats watch people go by."),
  "luz": ("The light", "Nazaré faces west. Every evening the sun goes down over the Atlantic and the whole town gathers at the viewpoints to watch."),
