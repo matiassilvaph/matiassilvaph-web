@@ -424,7 +424,7 @@ PT = {
 <li>Escolhe um modo e fica com ele toda a saída. Para começar, <a href="/pt/blog/modos-de-la-camara/">prioridade à abertura</a>.</li>
 </ul>
 <p>Com estes ajustes a câmara deixa de decidir por ti. O que fica é sair para fotografar.</p>
-<p class="next">Leitura anterior: <a href="/pt/blog/que-camara-comprar-para-empezar/">Que câmara comprar para começar a fotografar</a>.</p>
+<p class="next">Leitura anterior: <a href="/pt/blog/que-camara-comprar-para-empezar/">Que câmara comprar para começar a fotografar</a>. Seguinte: <a href="/pt/blog/que-lente-comprar/">Que objetiva comprar</a>.</p>
 """},
 "que-lente-comprar": {
  "title": 'Que objetiva comprar: para que serve cada focal e qual convém primeiro',

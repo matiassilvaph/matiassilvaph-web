@@ -830,7 +830,7 @@ POSTS = [
 <li>Elegí un modo y quedate con él toda la salida. Para empezar, <a href="/blog/modos-de-la-camara/">prioridad de apertura</a>.</li>
 </ul>
 <p>Con estos ajustes la cámara deja de decidir por vos. Lo que queda es salir a fotografiar.</p>
-<p class="next">Lectura anterior: <a href="/blog/que-camara-comprar-para-empezar/">Qué cámara comprar para empezar a fotografiar</a>.</p>
+<p class="next">Lectura anterior: <a href="/blog/que-camara-comprar-para-empezar/">Qué cámara comprar para empezar a fotografiar</a>. Siguiente: <a href="/blog/que-lente-comprar/">Qué lente comprar</a>.</p>
 """
  },
  "en": {
@@ -892,7 +892,7 @@ POSTS = [
 <li>Pick one mode and stick with it for the whole outing. To start, <a href="/en/blog/modos-de-la-camara/">aperture priority</a>.</li>
 </ul>
 <p>With these settings the camera stops deciding for you. What is left is to go out and photograph.</p>
-<p class="next">Previous: <a href="/en/blog/que-camara-comprar-para-empezar/">Which camera to buy to start photographing</a>.</p>
+<p class="next">Previous: <a href="/en/blog/que-camara-comprar-para-empezar/">Which camera to buy to start photographing</a>. Next: <a href="/en/blog/que-lente-comprar/">Which lens to buy</a>.</p>
 """
  },
 },
