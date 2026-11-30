@@ -1023,6 +1023,101 @@ POSTS = [
 """
  },
 },
+{
+ "slug": "como-hacer-un-buen-retrato",
+ "date": "2026-12-04",
+ "image": "familia",
+ "es": {
+  "title": 'Cómo hacer un buen retrato con luz natural',
+  "desc": 'Luz de ventana, distancia y lente, ajustes, encuadre y cómo dirigir a alguien que no es modelo. Lo esencial para retratar mejor.',
+  "cat": "Fundamentos",
+  "body": """
+<p class="lead">Un buen retrato depende menos del equipo que de tres decisiones: dónde está la luz, a qué distancia te parás y cómo hacés sentir a la persona. Las tres se pueden aprender con una ventana y alguien que quiera posar.</p>
+
+<h2>1. Buscá luz suave</h2>
+<p>La luz dura del mediodía marca ojeras y hace entrecerrar los ojos. Para retratos sirve la luz grande y suave:</p>
+<ul>
+<li><strong>Una ventana sin sol directo.</strong> Ubicá a la persona a uno o dos metros, girada unos 45 grados hacia la luz. Un lado de la cara queda iluminado y el otro en sombra suave.</li>
+<li><strong>Sombra abierta.</strong> La sombra de un árbol o un alero, con cielo abierto adelante. La luz es pareja a cualquier hora.</li>
+<li><strong>Hora dorada.</strong> La última hora antes de la puesta del sol: luz baja, cálida y lateral.</li>
+</ul>
+<p>Si el lado oscuro queda muy negro, poné una cartulina blanca del otro lado para devolver luz. Y fijate que en los ojos aparezca el reflejo de la ventana o del cielo: es lo que hace que una mirada parezca viva.</p>
+
+<h2>2. Alejate y usá una focal más larga</h2>
+<p>Muy cerca y con gran angular, la nariz crece y las orejas se achican. No es el lente el que deforma, es la distancia. Para cara y hombros funciona un 50 u 85 mm a dos o tres metros. Con el celular, pasá al 2x o 3x y alejate un paso. Si tenés dudas sobre qué lente usar, está explicado en <a href="/blog/que-lente-comprar/">qué lente comprar</a>.</p>
+
+<h2>3. Los ajustes</h2>
+<ul>
+<li><strong>Prioridad de apertura</strong>, entre f/1.8 y f/2.8 para una persona; f/4 a f/5.6 para un grupo.</li>
+<li><strong>Velocidad de 1/200 o más rápida.</strong> La gente se mueve más de lo que parece.</li>
+<li><strong>Foco en el ojo más cercano a la cámara.</strong> Activá la detección de ojos si tu cámara la tiene. Con aperturas abiertas, un error de pocos centímetros deja el ojo borroso.</li>
+</ul>
+
+<h2>4. Encuadre y fondo</h2>
+<p>Cámara a la altura de los ojos. No cortes en las articulaciones: ni cuello, ni codos, ni rodillas. Si la persona mira hacia un costado, dejá aire de ese lado. Y antes de disparar, mirá los bordes: un poste que sale de la cabeza arruina un buen retrato. Cuanto más lejos esté el fondo, más se desenfoca.</p>
+
+<h2>5. Dirigí hablando, no posando</h2>
+<p>Casi nadie está cómodo frente a una cámara. Lo que más ayuda es conversar mientras disparás y mostrar una foto que te guste a los pocos minutos. Algunas indicaciones simples:</p>
+<ul>
+<li>Mentón un poco adelante y abajo.</li>
+<li>Peso en la pierna de atrás.</li>
+<li>Manos ocupadas: un bolsillo, el pelo, una taza.</li>
+<li>Mirar lejos y volver a la cámara cuando contás tres.</li>
+</ul>
+<p>Evitá pedir "sonreí". La sonrisa que sirve es la que aparece cuando la persona se ríe de verdad.</p>
+
+<h2>Un ejercicio</h2>
+<p>Con la misma persona y la misma ventana, hacé tres fotos: de frente a la luz, a 45 grados y de costado. Ponelas una al lado de la otra. En esa comparación está la mitad de lo que hay que saber sobre retrato.</p>
+<p>Y antes de publicar el retrato de alguien, pedile permiso.</p>
+<p class="next">Lectura anterior: <a href="/blog/que-lente-comprar/">Qué lente comprar</a>.</p>
+"""
+ },
+ "en": {
+  "title": 'How to take a good portrait with natural light',
+  "desc": 'Window light, distance and lens, settings, framing and how to direct someone who is not a model. The essentials for better portraits.',
+  "cat": "Fundamentals",
+  "body": """
+<p class="lead">A good portrait depends less on gear than on three decisions: where the light is, how far away you stand and how you make the person feel. All three can be learned with a window and someone willing to pose.</p>
+
+<h2>1. Look for soft light</h2>
+<p>Hard midday light marks dark circles and makes people squint. Portraits need large, soft light:</p>
+<ul>
+<li><strong>A window without direct sun.</strong> Place the person one or two metres away, turned about 45 degrees towards the light. One side of the face is lit and the other falls into soft shadow.</li>
+<li><strong>Open shade.</strong> The shade of a tree or an awning, with open sky in front. The light is even at any time of day.</li>
+<li><strong>Golden hour.</strong> The last hour before sunset: low, warm, side light.</li>
+</ul>
+<p>If the dark side is too black, put a white card on the other side to bounce light back. And check that the reflection of the window or the sky appears in the eyes: it is what makes a gaze look alive.</p>
+
+<h2>2. Step back and use a longer focal length</h2>
+<p>Very close and with a wide angle, the nose grows and the ears shrink. It is not the lens that distorts, it is the distance. For head and shoulders, a 50 or 85 mm at two or three metres works well. With a phone, switch to 2x or 3x and take a step back. If you are unsure which lens to use, see <a href="/en/blog/que-lente-comprar/">which lens to buy</a>.</p>
+
+<h2>3. Settings</h2>
+<ul>
+<li><strong>Aperture priority</strong>, between f/1.8 and f/2.8 for one person; f/4 to f/5.6 for a group.</li>
+<li><strong>Shutter speed of 1/200 or faster.</strong> People move more than it seems.</li>
+<li><strong>Focus on the eye closest to the camera.</strong> Turn on eye detection if your camera has it. At wide apertures, a few centimetres of error leaves the eye blurred.</li>
+</ul>
+
+<h2>4. Framing and background</h2>
+<p>Camera at eye level. Do not crop at the joints: not the neck, elbows or knees. If the person looks to one side, leave space on that side. And before shooting, check the edges: a post growing out of someone's head ruins a good portrait. The further away the background, the more it blurs.</p>
+
+<h2>5. Direct by talking, not posing</h2>
+<p>Almost no one is comfortable in front of a camera. What helps most is talking while you shoot and showing a photo you like after a few minutes. A few simple directions:</p>
+<ul>
+<li>Chin slightly forward and down.</li>
+<li>Weight on the back leg.</li>
+<li>Busy hands: a pocket, hair, a cup.</li>
+<li>Look away and come back to the camera on the count of three.</li>
+</ul>
+<p>Avoid asking people to "smile". The smile that works is the one that appears when they actually laugh.</p>
+
+<h2>One exercise</h2>
+<p>With the same person and the same window, take three photos: facing the light, at 45 degrees and side-on. Put them next to each other. Half of what there is to know about portraits is in that comparison.</p>
+<p>And before publishing someone's portrait, ask for their permission.</p>
+<p class="next">Previous: <a href="/en/blog/que-lente-comprar/">Which lens to buy</a>.</p>
+"""
+ },
+},
 ]
 
 # Publicación programada: solo se publican los artículos cuya fecha ya llegó (hora de Buenos Aires).

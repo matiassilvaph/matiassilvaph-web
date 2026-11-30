@@ -486,4 +486,48 @@ PT = {
 <p>Durante uma semana, tira todas as fotografias numa só focal. Se tens zoom, deixa-o fixo em 35 ou 50 mm e não lhe toques. Ao início é desconfortável; ao terceiro dia começas a ver enquadramentos que antes não vias. No fim da semana vais saber se essa focal é para ti.</p>
 <p class="next">Leitura anterior: <a href="/pt/blog/como-configurar-una-camara-nueva/">Como configurar uma câmara nova</a>.</p>
 """},
+"como-hacer-un-buen-retrato": {
+ "title": 'Como fazer um bom retrato com luz natural',
+ "desc": 'Luz de janela, distância e objetiva, ajustes, enquadramento e como dirigir alguém que não é modelo. O essencial para retratar melhor.',
+ "cat": "Fundamentos",
+ "body": """
+<p class="lead">Um bom retrato depende menos do equipamento do que de três decisões: onde está a luz, a que distância te colocas e como fazes a pessoa sentir-se. As três aprendem-se com uma janela e alguém disposto a posar.</p>
+
+<h2>1. Procura luz suave</h2>
+<p>A luz dura do meio-dia marca olheiras e faz semicerrar os olhos. Para retratos serve a luz grande e suave:</p>
+<ul>
+<li><strong>Uma janela sem sol direto.</strong> Coloca a pessoa a um ou dois metros, virada cerca de 45 graus para a luz. Um lado do rosto fica iluminado e o outro em sombra suave.</li>
+<li><strong>Sombra aberta.</strong> A sombra de uma árvore ou de um toldo, com céu aberto à frente. A luz é uniforme a qualquer hora.</li>
+<li><strong>Hora dourada.</strong> A última hora antes do pôr do sol: luz baixa, quente e lateral.</li>
+</ul>
+<p>Se o lado escuro ficar demasiado negro, põe uma cartolina branca do outro lado para devolver luz. E repara se nos olhos aparece o reflexo da janela ou do céu: é o que faz um olhar parecer vivo.</p>
+
+<h2>2. Afasta-te e usa uma focal mais longa</h2>
+<p>Muito perto e com grande angular, o nariz cresce e as orelhas encolhem. Não é a objetiva que deforma, é a distância. Para rosto e ombros funciona uma 50 ou 85 mm a dois ou três metros. Com o telemóvel, passa para 2x ou 3x e afasta-te um passo. Se tens dúvidas sobre que objetiva usar, está explicado em <a href="/pt/blog/que-lente-comprar/">que objetiva comprar</a>.</p>
+
+<h2>3. Os ajustes</h2>
+<ul>
+<li><strong>Prioridade à abertura</strong>, entre f/1.8 e f/2.8 para uma pessoa; f/4 a f/5.6 para um grupo.</li>
+<li><strong>Velocidade de 1/200 ou mais rápida.</strong> As pessoas mexem-se mais do que parece.</li>
+<li><strong>Foco no olho mais próximo da câmara.</strong> Ativa a deteção de olhos se a tua câmara a tiver. Com aberturas grandes, um erro de poucos centímetros deixa o olho desfocado.</li>
+</ul>
+
+<h2>4. Enquadramento e fundo</h2>
+<p>Câmara à altura dos olhos. Não cortes nas articulações: nem pescoço, nem cotovelos, nem joelhos. Se a pessoa olha para um lado, deixa espaço desse lado. E antes de disparar, olha para as margens: um poste a sair da cabeça estraga um bom retrato. Quanto mais longe estiver o fundo, mais desfoca.</p>
+
+<h2>5. Dirige a conversar, não a posar</h2>
+<p>Quase ninguém está à vontade em frente a uma câmara. O que mais ajuda é conversar enquanto fotografas e mostrar uma fotografia de que gostes ao fim de poucos minutos. Algumas indicações simples:</p>
+<ul>
+<li>Queixo um pouco para a frente e para baixo.</li>
+<li>Peso na perna de trás.</li>
+<li>Mãos ocupadas: um bolso, o cabelo, uma chávena.</li>
+<li>Olhar para longe e voltar à câmara quando contas até três.</li>
+</ul>
+<p>Evita pedir "sorri". O sorriso que serve é o que aparece quando a pessoa se ri a sério.</p>
+
+<h2>Um exercício</h2>
+<p>Com a mesma pessoa e a mesma janela, tira três fotografias: de frente para a luz, a 45 graus e de lado. Põe-nas lado a lado. Nessa comparação está metade do que há para saber sobre retrato.</p>
+<p>E antes de publicar o retrato de alguém, pede autorização.</p>
+<p class="next">Leitura anterior: <a href="/pt/blog/que-lente-comprar/">Que objetiva comprar</a>.</p>
+"""},
 }
