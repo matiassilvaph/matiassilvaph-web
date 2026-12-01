@@ -1025,7 +1025,7 @@ POSTS = [
 },
 {
  "slug": "como-hacer-un-buen-retrato",
- "date": "2026-12-04",
+ "date": "2026-12-11",
  "image": "familia",
  "es": {
   "title": 'Cómo hacer un buen retrato con luz natural',
@@ -1069,7 +1069,7 @@ POSTS = [
 <h2>Un ejercicio</h2>
 <p>Con la misma persona y la misma ventana, hacé tres fotos: de frente a la luz, a 45 grados y de costado. Ponelas una al lado de la otra. En esa comparación está la mitad de lo que hay que saber sobre retrato.</p>
 <p>Y antes de publicar el retrato de alguien, pedile permiso.</p>
-<p class="next">Lectura anterior: <a href="/blog/que-lente-comprar/">Qué lente comprar</a>.</p>
+<p class="next">Lectura anterior: <a href="/blog/areas-de-enfoque/">Áreas de enfoque</a>.</p>
 """
  },
  "en": {
@@ -1114,13 +1114,13 @@ POSTS = [
 <h2>One exercise</h2>
 <p>With the same person and the same window, take three photos: facing the light, at 45 degrees and side-on. Put them next to each other. Half of what there is to know about portraits is in that comparison.</p>
 <p>And before publishing someone's portrait, ask for their permission.</p>
-<p class="next">Previous: <a href="/en/blog/que-lente-comprar/">Which lens to buy</a>.</p>
+<p class="next">Previous: <a href="/en/blog/areas-de-enfoque/">Focus areas</a>.</p>
 """
  },
 },
 {
  "slug": "areas-de-enfoque",
- "date": "2026-12-11",
+ "date": "2026-12-04",
  "image": "gato-muro",
  "es": {
   "title": 'Áreas de enfoque: dónde enfoca tu cámara y cuál elegir',
@@ -1165,7 +1165,7 @@ POSTS = [
 
 <h2>Un ejercicio</h2>
 <p>Buscá una escena con algo adelante y algo atrás, por ejemplo una persona frente a una reja. Sacá la misma foto en Ancho y en Punto flexible sobre los ojos. Compará dónde quedó el foco en cada una.</p>
-<p class="next">Lectura anterior: <a href="/blog/como-hacer-un-buen-retrato/">Cómo hacer un buen retrato</a>.</p>
+<p class="next">Lectura anterior: <a href="/blog/que-lente-comprar/">Qué lente comprar</a>.</p>
 """
  },
  "en": {
@@ -1211,7 +1211,7 @@ POSTS = [
 
 <h2>One exercise</h2>
 <p>Find a scene with something in front and something behind, for example a person in front of a fence. Take the same photo in Wide and in Flexible Spot on the eyes. Compare where the focus landed in each.</p>
-<p class="next">Previous: <a href="/en/blog/como-hacer-un-buen-retrato/">How to take a good portrait</a>.</p>
+<p class="next">Previous: <a href="/en/blog/que-lente-comprar/">Which lens to buy</a>.</p>
 """
  },
 },

@@ -528,7 +528,7 @@ PT = {
 <h2>Um exercício</h2>
 <p>Com a mesma pessoa e a mesma janela, tira três fotografias: de frente para a luz, a 45 graus e de lado. Põe-nas lado a lado. Nessa comparação está metade do que há para saber sobre retrato.</p>
 <p>E antes de publicar o retrato de alguém, pede autorização.</p>
-<p class="next">Leitura anterior: <a href="/pt/blog/que-lente-comprar/">Que objetiva comprar</a>.</p>
+<p class="next">Leitura anterior: <a href="/pt/blog/areas-de-enfoque/">Áreas de focagem</a>.</p>
 """},
 "areas-de-enfoque": {
  "title": 'Áreas de focagem: onde foca a tua câmara e qual escolher',
@@ -573,6 +573,6 @@ PT = {
 
 <h2>Um exercício</h2>
 <p>Procura uma cena com algo à frente e algo atrás, por exemplo uma pessoa diante de uma grade. Tira a mesma fotografia em Amplo e em Ponto flexível sobre os olhos. Compara onde ficou a focagem em cada uma.</p>
-<p class="next">Leitura anterior: <a href="/pt/blog/como-hacer-un-buen-retrato/">Como fazer um bom retrato</a>.</p>
+<p class="next">Leitura anterior: <a href="/pt/blog/que-lente-comprar/">Que objetiva comprar</a>.</p>
 """},
 }
