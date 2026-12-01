@@ -1118,6 +1118,103 @@ POSTS = [
 """
  },
 },
+{
+ "slug": "areas-de-enfoque",
+ "date": "2026-12-11",
+ "image": "gato-muro",
+ "es": {
+  "title": 'Áreas de enfoque: dónde enfoca tu cámara y cuál elegir',
+  "desc": 'Ancho, Zona, Centro, Punto flexible, Punto flexible expandido y Seguimiento, explicados con la Sony A7 III. Cuándo usar cada una.',
+  "cat": "Fundamentos",
+  "body": """
+<p class="lead">Una foto puede estar perfectamente enfocada y aun así estar mal: nítida en la pared de atrás y borrosa en la cara. Casi siempre el problema es el área de enfoque, la parte de la imagen donde la cámara busca enfocar. Elegirla bien es una de las decisiones que más cambian tus fotos.</p>
+
+<h2>Qué es el área de enfoque</h2>
+<p>Cuando apretás el botón de enfoque, la cámara no mira toda la escena por igual. Busca qué enfocar dentro de una zona del cuadro. Esa zona puede ser toda la imagen, un recuadro, el centro o un punto pequeño, y la elegís vos.</p>
+<p>Va de la mano con el modo de enfoque: AF-S enfoca una vez y se queda quieto; AF-C sigue enfocando mientras el sujeto se mueve. Uno define <em>cuándo</em> enfoca la cámara; el área define <em>dónde</em>.</p>
+<p>En la Sony A7 III se cambia en MENU → Ajustes de cámara1 → Área de enfoque, o desde el menú Fn. Los nombres de este artículo son los que aparecen en el menú en español.</p>
+
+<h2>Ancho</h2>
+<p>La cámara busca en toda la imagen y decide sola qué enfocar. Suele elegir lo más cercano o lo que tiene más contraste.</p>
+<p><strong>Cuándo sirve:</strong> sujetos que se mueven de forma imprevisible, como chicos o animales, o cuando no tenés tiempo de mover el punto. Con la detección de ojos activada funciona mejor, porque la cámara prioriza las caras.</p>
+<p><strong>El problema:</strong> a veces enfoca el fondo, una rama o un objeto en primer plano en vez de la persona.</p>
+
+<h2>Zona</h2>
+<p>Ubicás un recuadro en una parte del cuadro y la cámara elige qué enfocar dentro de él. Es un punto medio: vos decís dónde está el sujeto, la cámara se ocupa del detalle.</p>
+<p><strong>Cuándo sirve:</strong> personas, eventos, deporte y todo lo que se mueve dentro de una parte conocida del encuadre. Un patinador que entra por la izquierda de la rampa, alguien que camina hacia vos. Con AF-C, es la opción más confiable para movimiento.</p>
+
+<h2>Centro</h2>
+<p>La cámara enfoca solo lo que está en el centro del cuadro. Es la opción más simple y predecible.</p>
+<p><strong>Cuándo sirve:</strong> cuando el sujeto está en el medio, o con la técnica de enfocar y recomponer: centrás, enfocás, mantenés el enfoque y movés la cámara para encuadrar. Con aperturas muy abiertas y de cerca, al recomponer el foco se puede correr un poco.</p>
+
+<h2>Punto flexible</h2>
+<p>Elegís un punto exacto y lo movés con el joystick (multiselector) o tocando la pantalla. Tiene tres tamaños: S, M y L.</p>
+<p><strong>Cuándo sirve:</strong> objetos quietos, detalles, interiores, retratos posados y cualquier escena donde haya varias cosas a distinta distancia y quieras decidir vos cuál queda nítida. Un gato sobre un muro con ramas adelante, el ojo de una persona, una textura.</p>
+
+<h2>Punto flexible expandido</h2>
+<p>En el menú aparece como "Punto flex. expandid.". Funciona como el punto flexible, pero si la cámara no logra enfocar en ese punto, usa los puntos de alrededor como respaldo.</p>
+<p><strong>Cuándo sirve:</strong> sujetos chicos que se mueven un poco, como un pájaro en una rama, o cuando el punto exacto tiene poco contraste.</p>
+
+<h2>Seguimiento</h2>
+<p>No es un área más, sino una forma de usarlas. Elegís dónde empieza (Ancho, Zona, Centro, Punto flexible o Punto flexible expandido) y, mientras mantenés el enfoque en AF-C, la cámara sigue al sujeto por todo el cuadro aunque se aleje del punto inicial.</p>
+<p><strong>Cuándo sirve:</strong> sujetos que cruzan el encuadre, deporte, mascotas corriendo.</p>
+
+<h2>Una regla para empezar</h2>
+<p>Si se mueve, Zona con AF-C. Si está quieto, Punto flexible con AF-S. Con esas dos combinaciones resolvés casi todas las situaciones. Ancho y Seguimiento quedan para cuando el sujeto es imprevisible.</p>
+<p>Un consejo más: si separás el enfoque del disparador y enfocás con el botón trasero, el área de enfoque se vuelve todavía más útil. Está explicado en <a href="/blog/como-configurar-una-camara-nueva/">cómo configurar una cámara nueva</a>.</p>
+
+<h2>Un ejercicio</h2>
+<p>Buscá una escena con algo adelante y algo atrás, por ejemplo una persona frente a una reja. Sacá la misma foto en Ancho y en Punto flexible sobre los ojos. Compará dónde quedó el foco en cada una.</p>
+<p class="next">Lectura anterior: <a href="/blog/como-hacer-un-buen-retrato/">Cómo hacer un buen retrato</a>.</p>
+"""
+ },
+ "en": {
+  "title": 'Focus areas: where your camera focuses and which one to choose',
+  "desc": 'Wide, Zone, Center, Flexible Spot, Expanded Flexible Spot and Tracking, explained with the Sony A7 III. When to use each one.',
+  "cat": "Fundamentals",
+  "body": """
+<p class="lead">A photo can be perfectly focused and still be wrong: sharp on the wall behind and blurred on the face. Almost always the problem is the focus area, the part of the frame where the camera looks for focus. Choosing it well is one of the decisions that changes your photos the most.</p>
+
+<h2>What the focus area is</h2>
+<p>When you press the focus button, the camera does not look at the whole scene equally. It looks for something to focus on inside a part of the frame. That part can be the whole image, a box, the centre or a small point, and you choose it.</p>
+<p>It works together with the focus mode: AF-S focuses once and stays put; AF-C keeps focusing while the subject moves. One defines <em>when</em> the camera focuses; the area defines <em>where</em>.</p>
+<p>On the Sony A7 III it is set in MENU → Camera Settings1 → Focus Area, or from the Fn menu. The names below are the ones in the English menu, with the Spanish menu names in brackets.</p>
+
+<h2>Wide (Ancho)</h2>
+<p>The camera searches the whole frame and decides on its own what to focus on. It tends to pick whatever is closest or has the most contrast.</p>
+<p><strong>When it works:</strong> subjects that move unpredictably, like children or animals, or when you have no time to move the point. It works better with eye detection on, because the camera gives priority to faces.</p>
+<p><strong>The problem:</strong> sometimes it focuses on the background, a branch or something in the foreground instead of the person.</p>
+
+<h2>Zone (Zona)</h2>
+<p>You place a box in part of the frame and the camera chooses what to focus on inside it. It is a middle ground: you say where the subject is, the camera handles the detail.</p>
+<p><strong>When it works:</strong> people, events, sport and anything that moves within a known part of the frame. A skater coming in from the left of the ramp, someone walking towards you. With AF-C, it is the most reliable option for movement.</p>
+
+<h2>Center (Centro)</h2>
+<p>The camera focuses only on what is in the centre of the frame. It is the simplest and most predictable option.</p>
+<p><strong>When it works:</strong> when the subject is in the middle, or with focus and recompose: centre, focus, hold focus and move the camera to frame. At very wide apertures and close distances, recomposing can shift the focus slightly.</p>
+
+<h2>Flexible Spot (Punto flexible)</h2>
+<p>You choose an exact point and move it with the joystick (multi-selector) or by touching the screen. It comes in three sizes: S, M and L.</p>
+<p><strong>When it works:</strong> still objects, details, interiors, posed portraits and any scene with several things at different distances where you want to decide which one is sharp. A cat on a wall with branches in front, a person's eye, a texture.</p>
+
+<h2>Expanded Flexible Spot (Punto flexible expandido)</h2>
+<p>It works like Flexible Spot, but if the camera cannot focus on that point, it uses the surrounding points as a backup.</p>
+<p><strong>When it works:</strong> small subjects that move a little, like a bird on a branch, or when the exact point has little contrast.</p>
+
+<h2>Tracking (Seguimiento)</h2>
+<p>It is not another area but a way of using them. You choose where it starts (Wide, Zone, Center, Flexible Spot or Expanded Flexible Spot) and, while you hold focus in AF-C, the camera follows the subject across the frame even if it moves away from the starting point.</p>
+<p><strong>When it works:</strong> subjects crossing the frame, sport, pets running.</p>
+
+<h2>A rule to start with</h2>
+<p>If it moves, Zone with AF-C. If it is still, Flexible Spot with AF-S. Those two combinations cover almost every situation. Wide and Tracking are for when the subject is unpredictable.</p>
+<p>One more tip: if you separate focus from the shutter and focus with the back button, the focus area becomes even more useful. It is explained in <a href="/en/blog/como-configurar-una-camara-nueva/">how to set up a new camera</a>.</p>
+
+<h2>One exercise</h2>
+<p>Find a scene with something in front and something behind, for example a person in front of a fence. Take the same photo in Wide and in Flexible Spot on the eyes. Compare where the focus landed in each.</p>
+<p class="next">Previous: <a href="/en/blog/como-hacer-un-buen-retrato/">How to take a good portrait</a>.</p>
+"""
+ },
+},
 ]
 
 # Publicación programada: solo se publican los artículos cuya fecha ya llegó (hora de Buenos Aires).

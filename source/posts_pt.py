@@ -530,4 +530,49 @@ PT = {
 <p>E antes de publicar o retrato de alguém, pede autorização.</p>
 <p class="next">Leitura anterior: <a href="/pt/blog/que-lente-comprar/">Que objetiva comprar</a>.</p>
 """},
+"areas-de-enfoque": {
+ "title": 'Áreas de focagem: onde foca a tua câmara e qual escolher',
+ "desc": 'Amplo, Zona, Centro, Ponto flexível, Ponto flexível expandido e Seguimento, explicados com a Sony A7 III. Quando usar cada uma.',
+ "cat": "Fundamentos",
+ "body": """
+<p class="lead">Uma fotografia pode estar perfeitamente focada e mesmo assim estar mal: nítida na parede de trás e desfocada no rosto. Quase sempre o problema é a área de focagem, a parte da imagem onde a câmara procura focar. Escolhê-la bem é uma das decisões que mais mudam as tuas fotografias.</p>
+
+<h2>O que é a área de focagem</h2>
+<p>Quando carregas no botão de focagem, a câmara não olha para toda a cena por igual. Procura o que focar dentro de uma parte do enquadramento. Essa parte pode ser a imagem toda, um retângulo, o centro ou um ponto pequeno, e és tu que a escolhes.</p>
+<p>Funciona em conjunto com o modo de focagem: AF-S foca uma vez e fica parado; AF-C continua a focar enquanto o sujeito se mexe. Um define <em>quando</em> a câmara foca; a área define <em>onde</em>.</p>
+<p>Na Sony A7 III muda-se em MENU → Definições da câmara1 → Área de focagem, ou no menu Fn. Os nomes indicados entre parênteses são os do menu em espanhol, que é a referência deste artigo; no menu em português os nomes podem variar ligeiramente.</p>
+
+<h2>Amplo (Ancho)</h2>
+<p>A câmara procura em toda a imagem e decide sozinha o que focar. Costuma escolher o que está mais perto ou tem mais contraste.</p>
+<p><strong>Quando serve:</strong> sujeitos que se mexem de forma imprevisível, como crianças ou animais, ou quando não há tempo para mover o ponto. Funciona melhor com a deteção de olhos ativa, porque a câmara dá prioridade aos rostos.</p>
+<p><strong>O problema:</strong> às vezes foca o fundo, um ramo ou um objeto em primeiro plano em vez da pessoa.</p>
+
+<h2>Zona</h2>
+<p>Colocas um retângulo numa parte do enquadramento e a câmara escolhe o que focar dentro dele. É um meio-termo: tu dizes onde está o sujeito, a câmara trata do pormenor.</p>
+<p><strong>Quando serve:</strong> pessoas, eventos, desporto e tudo o que se mexe dentro de uma parte conhecida do enquadramento. Um skater que entra pela esquerda da rampa, alguém que caminha na tua direção. Com AF-C, é a opção mais fiável para movimento.</p>
+
+<h2>Centro</h2>
+<p>A câmara foca apenas o que está no centro do enquadramento. É a opção mais simples e previsível.</p>
+<p><strong>Quando serve:</strong> quando o sujeito está ao meio, ou com a técnica de focar e recompor: centras, focas, manténs a focagem e moves a câmara para enquadrar. Com aberturas muito grandes e de perto, ao recompor a focagem pode deslocar-se um pouco.</p>
+
+<h2>Ponto flexível (Punto flexible)</h2>
+<p>Escolhes um ponto exato e moves com o joystick (multisseletor) ou tocando no ecrã. Tem três tamanhos: S, M e L.</p>
+<p><strong>Quando serve:</strong> objetos parados, pormenores, interiores, retratos posados e qualquer cena com várias coisas a distâncias diferentes em que queiras decidir qual fica nítida. Um gato num muro com ramos à frente, o olho de uma pessoa, uma textura.</p>
+
+<h2>Ponto flexível expandido (Punto flex. expandid.)</h2>
+<p>Funciona como o ponto flexível, mas se a câmara não conseguir focar nesse ponto, usa os pontos à volta como apoio.</p>
+<p><strong>Quando serve:</strong> sujeitos pequenos que se mexem um pouco, como um pássaro num ramo, ou quando o ponto exato tem pouco contraste.</p>
+
+<h2>Seguimento (Seguimiento)</h2>
+<p>Não é mais uma área, mas uma forma de as usar. Escolhes onde começa (Amplo, Zona, Centro, Ponto flexível ou Ponto flexível expandido) e, enquanto manténs a focagem em AF-C, a câmara segue o sujeito por todo o enquadramento, mesmo que se afaste do ponto inicial.</p>
+<p><strong>Quando serve:</strong> sujeitos que atravessam o enquadramento, desporto, animais a correr.</p>
+
+<h2>Uma regra para começar</h2>
+<p>Se se mexe, Zona com AF-C. Se está parado, Ponto flexível com AF-S. Com essas duas combinações resolves quase todas as situações. Amplo e Seguimento ficam para quando o sujeito é imprevisível.</p>
+<p>Mais um conselho: se separares a focagem do disparador e focares com o botão traseiro, a área de focagem torna-se ainda mais útil. Está explicado em <a href="/pt/blog/como-configurar-una-camara-nueva/">como configurar uma câmara nova</a>.</p>
+
+<h2>Um exercício</h2>
+<p>Procura uma cena com algo à frente e algo atrás, por exemplo uma pessoa diante de uma grade. Tira a mesma fotografia em Amplo e em Ponto flexível sobre os olhos. Compara onde ficou a focagem em cada uma.</p>
+<p class="next">Leitura anterior: <a href="/pt/blog/como-hacer-un-buen-retrato/">Como fazer um bom retrato</a>.</p>
+"""},
 }
