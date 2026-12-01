@@ -1155,8 +1155,8 @@ POSTS = [
 <p>En el menú aparece como "Punto flex. expandid.". Funciona como el punto flexible, pero si la cámara no logra enfocar en ese punto, usa los puntos de alrededor como respaldo.</p>
 <p><strong>Cuándo sirve:</strong> sujetos chicos que se mueven un poco, como un pájaro en una rama, o cuando el punto exacto tiene poco contraste.</p>
 
-<h2>Seguimiento</h2>
-<p>No es un área más, sino una forma de usarlas. Elegís dónde empieza (Ancho, Zona, Centro, Punto flexible o Punto flexible expandido) y, mientras mantenés el enfoque en AF-C, la cámara sigue al sujeto por todo el cuadro aunque se aleje del punto inicial.</p>
+<h2>Seguimiento (o AF de bloqueo)</h2>
+<p>Según la versión del menú, aparece como "Seguimiento" o como "AF de bloqueo": por ejemplo, "AF de bloqueo: Punto flex. expan.". No es un área más, sino una forma de usarlas. Elegís dónde empieza (Ancho, Zona, Centro, Punto flexible o Punto flexible expandido) y, mientras mantenés el enfoque en AF-C, la cámara sigue al sujeto por todo el cuadro aunque se aleje del punto inicial.</p>
 <p><strong>Cuándo sirve:</strong> sujetos que cruzan el encuadre, deporte, mascotas corriendo.</p>
 
 <h2>Una regla para empezar</h2>
@@ -1201,8 +1201,8 @@ POSTS = [
 <p>It works like Flexible Spot, but if the camera cannot focus on that point, it uses the surrounding points as a backup.</p>
 <p><strong>When it works:</strong> small subjects that move a little, like a bird on a branch, or when the exact point has little contrast.</p>
 
-<h2>Tracking (Seguimiento)</h2>
-<p>It is not another area but a way of using them. You choose where it starts (Wide, Zone, Center, Flexible Spot or Expanded Flexible Spot) and, while you hold focus in AF-C, the camera follows the subject across the frame even if it moves away from the starting point.</p>
+<h2>Tracking (Seguimiento or AF de bloqueo)</h2>
+<p>Depending on the menu version, it appears as "Tracking" or as "Lock-on AF" ("AF de bloqueo" in Spanish). It is not another area but a way of using them. You choose where it starts (Wide, Zone, Center, Flexible Spot or Expanded Flexible Spot) and, while you hold focus in AF-C, the camera follows the subject across the frame even if it moves away from the starting point.</p>
 <p><strong>When it works:</strong> subjects crossing the frame, sport, pets running.</p>
 
 <h2>A rule to start with</h2>

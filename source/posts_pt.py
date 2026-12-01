@@ -563,8 +563,8 @@ PT = {
 <p>Funciona como o ponto flexível, mas se a câmara não conseguir focar nesse ponto, usa os pontos à volta como apoio.</p>
 <p><strong>Quando serve:</strong> sujeitos pequenos que se mexem um pouco, como um pássaro num ramo, ou quando o ponto exato tem pouco contraste.</p>
 
-<h2>Seguimento (Seguimiento)</h2>
-<p>Não é mais uma área, mas uma forma de as usar. Escolhes onde começa (Amplo, Zona, Centro, Ponto flexível ou Ponto flexível expandido) e, enquanto manténs a focagem em AF-C, a câmara segue o sujeito por todo o enquadramento, mesmo que se afaste do ponto inicial.</p>
+<h2>Seguimento (Seguimiento ou AF de bloqueo)</h2>
+<p>Conforme a versão do menu, aparece como "Seguimiento" ou como "AF de bloqueo". Não é mais uma área, mas uma forma de as usar. Escolhes onde começa (Amplo, Zona, Centro, Ponto flexível ou Ponto flexível expandido) e, enquanto manténs a focagem em AF-C, a câmara segue o sujeito por todo o enquadramento, mesmo que se afaste do ponto inicial.</p>
 <p><strong>Quando serve:</strong> sujeitos que atravessam o enquadramento, desporto, animais a correr.</p>
 
 <h2>Uma regra para começar</h2>
