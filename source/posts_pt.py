@@ -484,7 +484,7 @@ PT = {
 
 <h2>Um exercício antes de comprar</h2>
 <p>Durante uma semana, tira todas as fotografias numa só focal. Se tens zoom, deixa-o fixo em 35 ou 50 mm e não lhe toques. Ao início é desconfortável; ao terceiro dia começas a ver enquadramentos que antes não vias. No fim da semana vais saber se essa focal é para ti.</p>
-<p class="next">Leitura anterior: <a href="/pt/blog/como-configurar-una-camara-nueva/">Como configurar uma câmara nova</a>.</p>
+<p class="next">Leitura anterior: <a href="/pt/blog/como-configurar-una-camara-nueva/">Como configurar uma câmara nova</a>. Seguinte: <a href="/pt/blog/areas-de-enfoque/">Áreas de focagem</a>.</p>
 """},
 "como-hacer-un-buen-retrato": {
  "title": 'Como fazer um bom retrato com luz natural',

@@ -958,7 +958,7 @@ POSTS = [
 
 <h2>Un ejercicio antes de comprar</h2>
 <p>Durante una semana, sacá todas tus fotos en una sola focal. Si tenés zoom, dejalo fijo en 35 o 50 mm y no lo toques. Al principio incomoda; al tercer día empezás a ver encuadres que antes no veías. Al final de la semana vas a saber si esa focal es para vos.</p>
-<p class="next">Lectura anterior: <a href="/blog/como-configurar-una-camara-nueva/">Cómo configurar una cámara nueva</a>.</p>
+<p class="next">Lectura anterior: <a href="/blog/como-configurar-una-camara-nueva/">Cómo configurar una cámara nueva</a>. Siguiente: <a href="/blog/areas-de-enfoque/">Áreas de enfoque</a>.</p>
 """
  },
  "en": {
@@ -1019,7 +1019,7 @@ POSTS = [
 
 <h2>One exercise before buying</h2>
 <p>For a week, take all your photographs at a single focal length. If you have a zoom, leave it at 35 or 50 mm and do not touch it. At first it feels awkward; by the third day you start seeing frames you did not see before. By the end of the week you will know whether that focal length is for you.</p>
-<p class="next">Previous: <a href="/en/blog/como-configurar-una-camara-nueva/">How to set up a new camera</a>.</p>
+<p class="next">Previous: <a href="/en/blog/como-configurar-una-camara-nueva/">How to set up a new camera</a>. Next: <a href="/en/blog/areas-de-enfoque/">Focus areas</a>.</p>
 """
  },
 },
